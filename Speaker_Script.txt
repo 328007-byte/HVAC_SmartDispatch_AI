@@ -1,0 +1,25 @@
+HVAC SmartDispatch AI — Individual presentation script (target: about 4 minutes 50 seconds)
+
+Slide 1 — Introduction
+My project is HVAC SmartDispatch AI. It is a classroom prototype for heating, ventilation, and air conditioning service companies. The idea is to combine an AI receptionist with an employee availability dashboard. The goal is to help a company organize customer calls and find an employee who is free, accepting calls, and qualified for the request.
+
+Slide 2 — Problem
+HVAC technicians spend much of their day traveling or working at job sites. A technician who is busy should not be treated as available for a new call. At the same time, customers may need help with a repair, maintenance, or scheduling. If a dispatcher has to check everyone's status manually, it can take extra time and calls may be delayed. My project focuses on making employee availability easier to understand.
+
+Slide 3 — Solution
+The customer describes what they need. The AI receptionist predicts the reason for the call as Repair, Maintenance, or Scheduling. Then the dispatch logic checks each employee. It looks at three things: whether the employee is marked Available, whether they are accepting calls, and whether their listed skills match the request. If someone matches, the prototype displays a suggested assignment. If nobody matches, it tells the dispatcher that no employee is available.
+
+Slide 4 — Customers and alternatives
+The intended customers are small and medium HVAC service companies that coordinate several technicians. Their alternatives could include a receptionist, phone messages, shared calendars, or existing dispatch software. My idea is not proven to have customer demand yet. It is a business hypothesis that a simple availability and call-routing view could reduce coordination work. A real business would need interviews and testing with HVAC companies before deciding whether to sell it.
+
+Slide 5 — How it works
+I created a synthetic dataset of 90 fictional call descriptions. It has 30 examples each for Repair, Maintenance, and Scheduling. The app splits the data into 80 percent for training and 20 percent for testing, while keeping the categories balanced. TF-IDF converts words into numerical features, and Logistic Regression learns patterns from the training examples. The app evaluates the model on held-out examples. After predicting the call reason, separate routing rules check employee availability and skills. The AI prediction does not decide who is free; the employee status controls do that.
+
+Slide 6 — Demonstration
+For my demonstration, I first set one employee to At job site and leave another employee Available and accepting calls. Then I enter: “My air conditioner is running but the house is still warm.” I click the button. The model predicts a call reason, and the dispatch logic checks which employee matches. The result is a simulated routing suggestion. This helps show how the idea could organize calls. It does not actually answer or transfer a telephone call.
+
+Slide 7 — Testing and limitations
+I tested the concept by planning examples from all three categories and by changing employee statuses and call acceptance. I will report the actual test accuracy shown by my running app, not a made-up score. One limitation is that the model only knows three categories and learns from a small synthetic dataset. It may misunderstand unusual customer descriptions. One design improvement is keeping work status and call acceptance as separate settings. That prevents an employee who is free but not taking calls from being selected.
+
+Slide 8 — Business value and next steps
+The potential value is more organized call handling and a clearer view of technician availability. These benefits are estimates until a real company measures them. The classroom prototype uses Python and free libraries, with no paid phone service. The next steps would be to interview HVAC workers, collect approved and privacy-safe examples, test the routing process, and only later investigate secure phone integration. This project demonstrates my skills in Python, data preparation, machine learning, interface design, and testing. Thank you.

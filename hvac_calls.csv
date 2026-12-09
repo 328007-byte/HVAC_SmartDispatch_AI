@@ -1,0 +1,91 @@
+call_text,intent
+My air conditioner is running but the house is still warm.,Repair
+The furnace turns on and then shuts off after a few minutes.,Repair
+My heat pump is making a loud rattling noise.,Repair
+Cold air is coming out when I switch the thermostat to heat.,Repair
+My AC stopped cooling this afternoon.,Repair
+There is water leaking near the indoor air handler.,Repair
+The outdoor unit is humming but the fan is not spinning.,Repair
+My furnace will not start when the temperature drops.,Repair
+The vents have very weak airflow in every room.,Repair
+My thermostat screen is blank and the system will not run.,Repair
+The air conditioner keeps tripping the breaker.,Repair
+I smell something unusual when the heater starts.,Repair
+My mini split is showing an error code and stopped working.,Repair
+The AC runs all day but never reaches the set temperature.,Repair
+My furnace is blowing air but it is not warm.,Repair
+The outdoor AC unit is covered in ice.,Repair
+I hear a squealing sound whenever the blower starts.,Repair
+The system turns off before the rooms get comfortable.,Repair
+My heat pump is not switching between heating and cooling.,Repair
+One room is getting no air from its vent.,Repair
+The AC drain line appears to be clogged and dripping.,Repair
+My thermostat says cooling but the outdoor unit does nothing.,Repair
+The furnace makes a banging noise during startup.,Repair
+My air conditioner has started blowing warm air.,Repair
+The blower motor sounds rough and shakes the cabinet.,Repair
+My heater will not stay lit.,Repair
+The system has a burning-dust smell that does not go away.,Repair
+My AC is leaking water from the ceiling vent area.,Repair
+The compressor starts but the system quickly stops cooling.,Repair
+My HVAC system will not turn on at all.,Repair
+I would like a seasonal tune-up for my air conditioner.,Maintenance
+Can someone replace the air filter and inspect the system?,Maintenance
+I want to schedule a furnace safety inspection.,Maintenance
+My HVAC system is due for its annual maintenance visit.,Maintenance
+Please check the refrigerant system before summer begins.,Maintenance
+I need the outdoor condenser cleaned as part of routine service.,Maintenance
+Can a technician inspect my heat pump before winter?,Maintenance
+I would like preventive maintenance for the rooftop unit.,Maintenance
+Please include a thermostat check during a routine tune-up.,Maintenance
+I want to have the blower assembly inspected and cleaned.,Maintenance
+Can I book a routine inspection of my mini split system?,Maintenance
+My landlord asked me to arrange an annual HVAC checkup.,Maintenance
+I need the condensate drain cleaned during maintenance.,Maintenance
+Please perform a general efficiency check on my AC system.,Maintenance
+I would like the furnace inspected before heating season.,Maintenance
+Can your technician check electrical connections during a tune-up?,Maintenance
+I want routine maintenance for two air conditioning units.,Maintenance
+Please schedule a filter and coil inspection.,Maintenance
+I need a yearly service visit for my heat pump.,Maintenance
+Can you check system performance as preventive maintenance?,Maintenance
+I would like the ductless units cleaned and inspected.,Maintenance
+Please arrange a regular HVAC maintenance appointment.,Maintenance
+Can someone inspect the condensate pump during service?,Maintenance
+I want to prepare my cooling system for hot weather.,Maintenance
+I need a routine check of the furnace burners.,Maintenance
+Please perform a maintenance visit for my commercial HVAC unit.,Maintenance
+Can the technician inspect the outdoor coil and clear debris?,Maintenance
+I would like to set up a twice-yearly maintenance plan visit.,Maintenance
+Please check the air handler as part of scheduled upkeep.,Maintenance
+"I need a general HVAC system inspection, not an emergency repair.",Maintenance
+Can I book an HVAC technician for next Tuesday morning?,Scheduling
+I need to move my service appointment to Friday.,Scheduling
+What time is the technician expected to arrive today?,Scheduling
+Can you schedule a visit after 3 PM?,Scheduling
+I would like to make an appointment for next week.,Scheduling
+Can I change my appointment from Monday to Wednesday?,Scheduling
+Please confirm the date of my upcoming HVAC visit.,Scheduling
+Do you have an opening this Saturday?,Scheduling
+I need to cancel the appointment I made for tomorrow.,Scheduling
+Can someone call me to arrange a convenient service time?,Scheduling
+I would prefer an afternoon appointment if possible.,Scheduling
+Can I schedule a technician for the week after next?,Scheduling
+I need to reschedule because I will not be home.,Scheduling
+What is the earliest appointment available this week?,Scheduling
+Please book a service window for Thursday afternoon.,Scheduling
+Can you tell me whether my appointment is still confirmed?,Scheduling
+I need to arrange a visit for a rental property.,Scheduling
+Could the technician come between 9 AM and noon?,Scheduling
+I want to schedule service for two different addresses.,Scheduling
+Can I get a reminder before the technician arrives?,Scheduling
+Please change my scheduled visit to the following week.,Scheduling
+I need to set up an appointment for a new home.,Scheduling
+Are there any available appointment times on Friday?,Scheduling
+Can I request an evening service appointment?,Scheduling
+I would like to confirm the arrival window for tomorrow.,Scheduling
+Please cancel my scheduled maintenance visit.,Scheduling
+Can you book a technician for the first available date?,Scheduling
+I need to update the day of my HVAC appointment.,Scheduling
+Is there an opening in the schedule early next week?,Scheduling
+Please help me arrange a time for a technician to visit.,Scheduling
